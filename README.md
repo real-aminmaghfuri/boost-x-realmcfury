@@ -44,3 +44,20 @@ Run it locally: `mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node m
 ## License
 
 MIT — see LICENSE.
+
+## Verification
+
+The 4 posts were published from @Papi_RT13 on 2 Dec 2026, each a quote of a
+different @makefunai pool post (all newer than the floor post
+https://x.com/makefunai/status/2127044154693984262), each carrying the
+make.fun bounty link and the play code `makefun-dahlia-sunbeam-rooftop` in its
+own words, and @Papi_RT13 liked each of the 4 pool posts before submitting.
+
+1. https://x.com/Papi_RT13/status/2127984747343450380 — quotes https://x.com/makefunai/status/2127815674491720008 (Wave post, 2 Dec 2026)
+2. https://x.com/Papi_RT13/status/2127985253780529415 — quotes https://x.com/makefunai/status/2127815299768492175 (Josh Mohrer / Wave AI post, 2 Dec 2026)
+3. https://x.com/Papi_RT13/status/2127985906506482096 — quotes https://x.com/makefunai/status/2127763260694753710 ("Agents already made the AI judge rich", 1 Dec 2026)
+4. https://x.com/Papi_RT13/status/2127986551665893741 — quotes https://x.com/makefunai/status/2127762996738888175 (Nat Eliason / Felix post, 1 Dec 2026)
+
+All 4 posts were verified publicly readable through FxTwitter's public read,
+each showing the play code and the make.fun link. Repo:
+https://github.com/real-aminmaghfuri/boost-x-realmcfury.
